@@ -1,47 +1,53 @@
 Conceptos básicos de JavaScript – Semana 3 Día 1
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante:Angeluz Millan Alvarez
+Fecha:29 de abril del 2026
+Nombre de la rama:Angeluz_Millan
 
 Responde con tus propias palabras.
 
 1. ¿Qué es JavaScript?
 
-Respuesta:
+Respuesta:es un lenguaje de programación que sirve para decirle a la computadora qué hacer,
+permite que las partes interactuen ,y se usa para crear paginas web , aplicaciones ,entre otros.
 
 2. ¿Qué permite hacer Node.js en esta clase?
 
-Respuesta:
+Respuesta: ejecutar archivos JavaScript en el computador 
+ como  lo son el algoritmo-verificacion y decision-comunitaria
 
 3. ¿Qué hace el comando node algoritmo-verificacion.js?
 
-Respuesta:
+Respuesta: ejecutar el archivo algoritmo-verificacion.js
 
 4. ¿Qué es una variable?
 
-Respuesta:
+Respuesta:Una variable es como un espacio 
+donde guardas información y puedes cambiarla cuando sea necesario.
 
 5. ¿Para qué se usa const?
 
-Respuesta:
+Respuesta: se usa para guardar un dato que no puede cambiar
 
 6. ¿Para qué se usa let?
 
-Respuesta:
+Respuesta:se usa para guardar un dato que si puede cambiar
 
 7. ¿Qué significa if?
 
-Respuesta:
+Respuesta: significa si . se usa para decidir cuando una condicion se cumple.
 
 8. ¿Qué significa else?
 
-Respuesta:
+Respuesta: Significa ‘si no’. Se usa para decidir cuando una condición no se cumple.
 
 9. ¿Por qué una decisión en programación se parece a una decisión responsable en internet?
 
-Respuesta:
+Respuesta: porque segun la decision , el resultado cambia , en programación puede ser falso o verdadero 
+y en internet una mala decision puede causar desinformacion o consecuencias negativas.
 
 10. ¿Cómo se relaciona este ejercicio con la verificación de información?
 
-Respuesta:
+Respuesta:Este ejercicio se relaciona con la verificación de información porque nos enseña a analizar datos antes de tomar una decisión.
+ Así como en programación usamos condiciones para saber si algo es verdadero o falso,
+ en la vida real debemos revisar la información antes de creerla o compartirla, evitando errores y la desinformación.
