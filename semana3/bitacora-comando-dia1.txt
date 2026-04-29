@@ -10,7 +10,7 @@ node archivo.js
 Escribe los comandos que usaste durante la práctica.
 1. Comando usado para clonar el repositorio:
 
-Respuesta: git cloner
+Respuesta: git clone
 
 2. Comando usado para entrar a la carpeta del proyecto:
 
